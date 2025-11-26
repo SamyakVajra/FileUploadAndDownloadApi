@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>FileUploadDemo</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FileUploadDemo.Domain\FileUploadDemo.Domain.csproj" />
+    <ProjectReference Include="..\FileUploadDemo.Application.Contracts\FileUploadDemo.Application.Contracts.csproj" />
+    <ProjectReference Include="..\FileUploadDemo.EntityFrameworkCore\FileUploadDemo.EntityFrameworkCore.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Hangfire.PostgreSql" Version="1.20.12" />
+    <PackageReference Include="Microsoft.AspNetCore.Hosting" Version="2.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Features" Version="5.0.17" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.0" />
+    <PackageReference Include="Volo.Abp.Account.Application" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.Identity.Application" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Application" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Application" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Application" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Application" Version="9.3.5" />
+  </ItemGroup>
+
+</Project>
